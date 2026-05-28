@@ -1,0 +1,5 @@
+# Exercício 03
+def soma(a, b, c):
+    return a + b + c
+
+print(soma(1, 2, 3))

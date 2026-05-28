@@ -1,0 +1,3 @@
+Esse código irá printar: 0, 1, 2. 
+
+Esse código declara uma variável x com o valor 0. Após, há um while, que será verdadeiro enquanto o valor de x for menor do que 3. Enquanto essa variável possuir um valor menor que 3, printamos o valor de x e em seguida somamos com 1, criando uma contagem. Assim, quando o valor de x for 3, o while será falso, encerrando assim o código.

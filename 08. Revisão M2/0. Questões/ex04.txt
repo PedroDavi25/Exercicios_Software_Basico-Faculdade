@@ -1,0 +1,1 @@
+Matrix é uma estrutura bidimensional. possue uma dimensão com linhas e outra com colunas. Em python, são listas dentro de listas.

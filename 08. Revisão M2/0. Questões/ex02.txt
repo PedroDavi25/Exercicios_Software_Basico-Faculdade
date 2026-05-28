@@ -1,0 +1,1 @@
+O while; Enquanto a condição for verdadeira, o código dentro do while será executado. Quando a condição for falsa, o código dentro do while será encerrado.
